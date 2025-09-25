@@ -1,0 +1,84 @@
+body {
+    background-color: #F5F5F5;
+}
+
+* {
+    scroll-padding-top: 67.97px;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.nav-link {
+    color: white;
+    padding: 10px;
+}
+
+.home-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../image/hero-bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.icon-circle {
+    border: solid 10px #0078FF;
+    width: 100px;
+    height: 100px;
+    transition: all 0.5s;
+}
+
+.inner-icon:hover .icon-circle {
+    background-color: #0078FF;
+    border: solid 10px #CDE1F8;
+    color: white;
+}
+
+.icon-circl {
+    border: solid 10px rgba(255, 255, 255, 0.695);
+    width: 100px;
+    height: 100px;
+}
+
+.counters-section {
+    background-image: linear-gradient(#0077ff9f, #0077ff9f), url(../image/counters-bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.carousel-section {
+    background-image: linear-gradient(#0077ff9f, #0077ff9f), url(../image/overlay-bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+.contact-section {
+    background-image: linear-gradient(#0077ff9f, #0077ff9f), url(../image/overlay-bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.icon-brand {
+    border: solid 5px #0078FF;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    transition: all 0.5s;
+    margin: 5px;
+
+}
+
+.icon-brand:hover {
+    background-color: #0078FF;
+    color: white;
+}
